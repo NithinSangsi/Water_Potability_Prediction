@@ -34,6 +34,7 @@ The dataset used for this project contains the following water quality attribute
 ---
 
 ## ⚡ Requirements
+
 Make sure you have the following installed:
 
 - Python 3.8+
@@ -44,7 +45,7 @@ Make sure you have the following installed:
 
 ## 🛠 Steps to Run the Notebook
   
-  Clone this repository:
+  ### Clone this repository:
 
       git clone https://github.com/NithinSangsi/water-potability-prediction.git
       cd water-potability-prediction
@@ -54,29 +55,45 @@ Make sure you have the following installed:
 
   ### Launch Jupyter Notebook:
 
-      jupyter notebook
-      Open Water_potability_model.ipynb.
+jupyter notebook
+
+
+Open Water_potability_model.ipynb.
 
 ### Run the cells sequentially to:
 
-      Perform EDA
-      Train the models
-      View performance metrics
+Perform EDA
+
+
+Train the models
+
+
+View performance metrics
 
 ## 📈 Expected Results
 
-    Visualizations of feature distributions and correlations
-    Data cleaning & preprocessing steps
-    Machine learning models predicting water potability
-    Evaluation metrics like accuracy, precision, recall, and F1-score
+ Visualizations of feature distributions and correlations
+
+ 
+ Data cleaning & preprocessing steps
+
+ 
+ Machine learning models predicting water potability
+
+ 
+ Evaluation metrics like accuracy, precision, recall, and F1-score
 
 ## 📌 Future Work
 
   Try deep learning models for improved accuracy
+
+  
   Deploy the model as a web app
+
+  
   Automate data cleaning & retraining pipeline
 
 ## 🤝 Contributing
 
-    Feel free to fork this repo, open issues, and submit pull requests to enhance the project.
+Feel free to fork this repo, open issues, and submit pull requests to enhance the project.
     
